@@ -1,0 +1,6 @@
+2026-12-08 08:01:12 INFO user=naser ip=192.168.10.15 status=200
+2026-12-08 08:02:45 WARN user=guest ip=10.0.0.44 status=401
+2026-12-08 08:03:10 ERROR user=guest ip=10.0.0.44 status=403
+2026-12-08 08:04:02 ERROR user=root ip=172.16.5.90 status=403
+2026-12-08 08:05:19 ERROR user=guest ip=10.0.0.44 status=403
+2026-12-08 08:06:30 INFO user=naser ip=192.168.10.15 status=200
